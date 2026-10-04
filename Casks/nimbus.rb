@@ -1,9 +1,9 @@
 cask "nimbus" do
-  version "0.1.49"
+  version "0.1.50"
 
   on_macos do
     on_arm do
-      sha256 "2ffbe29e45dee5b23876eda5c9311a43adc728a4b11a32ee6973572c0e3db447"
+      sha256 "b81263e1235cceec972f1d9be2f0f9f3d09ad9f47b2f92a4e20751493fbfd00b"
       url "https://github.com/nimbus/nimbus/releases/download/v#{version}/nimbus_darwin_arm64.tar.gz"
     end
     # Intel Macs are not a release target: there is no nimbus_darwin_x86_64
@@ -13,11 +13,11 @@ cask "nimbus" do
   end
   on_linux do
     on_arm do
-      sha256 "c203c792537155ab4b75374d4d83632691fbf6bbeb4a9ba9d058dfd96f3b90b5"
+      sha256 "015f6b87b93aa52d2253e66dd41631d1ee6cf7cf85b60211e216374f987ee648"
       url "https://github.com/nimbus/nimbus/releases/download/v#{version}/nimbus_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d0fbcfcd9fa48d1633bce6058dc022a588cfdf2ecab80c91b5e740e142a050f8"
+      sha256 "0801eab8ac12cd3d1ce4090fe6d0eac2075c3521a459732722ac6dc52bd6a2c0"
       url "https://github.com/nimbus/nimbus/releases/download/v#{version}/nimbus_linux_x86_64.tar.gz"
     end
   end
